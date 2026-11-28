@@ -2,7 +2,7 @@
 
 > Calculators and guides for ROB RUN, the multiplayer crime sandbox by Kefir (free to play, in Early Access on Steam since 4 November 2026). Every page exists in Russian, English, Spanish, Portuguese, German and French. Numbers come from the game files and in-game screenshots, and names are the game's own.
 
-Updated: 2026-11-26
+Updated: 2026-11-28
 
 ## Key facts
 
@@ -23,6 +23,9 @@ Updated: 2026-11-26
 ## Guides
 
 - [Beginner guide](https://robruncalc.com/en/start/): Where to start: the tutorial, roles, first money and how not to lose everything.
+- [How to make money](https://robruncalc.com/en/money/): Every way: robbery, dumpsters, cargo, production, police, taxes and businesses.
+- [House and plot](https://robruncalc.com/en/house/): Rent a plot, buy a settlement, houses, buildings and base defense.
+- [Cars](https://robruncalc.com/en/cars/): Renting and buying, every car with its price, the garage and tuning.
 - [How jail time works](https://robruncalc.com/en/jail-time/): The formula, the 40% rule and a real court ruling line by line.
 - [Tattoos](https://robruncalc.com/en/tattoos/): All 23 Tattoo Artist tattoos and the jail time each one needs.
 - [Change server and play with friends](https://robruncalc.com/en/servers/): Change state, find your friends and party up.

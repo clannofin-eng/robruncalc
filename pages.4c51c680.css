@@ -72,6 +72,7 @@ h3{font-size:17px;margin:22px 0 8px}
 .prices th:nth-child(1){width:44%}.prices th:nth-child(2){width:9%}.prices th:nth-child(3){width:15%}.prices th:nth-child(4){width:18%}.prices th:nth-child(5){width:14%}
 .prices th:nth-child(n+2){white-space:normal}
 .prices td:first-child{overflow-wrap:anywhere}
+.prices.bt7 th:nth-child(1){width:30%}.prices.bt7 th:nth-child(2){width:8%}.prices.bt7 th:nth-child(3){width:14%}.prices.bt7 th:nth-child(4){width:10%}.prices.bt7 th:nth-child(5){width:9%}.prices.bt7 th:nth-child(6){width:15%}.prices.bt7 th:nth-child(7){width:14%}
 .note{color:var(--dust);font-size:14.5px;margin:10px 0 0}
 .hint{color:var(--dust);font-size:14px;margin:0 0 6px}
 .faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px 24px;margin-top:6px}
@@ -88,6 +89,8 @@ h3{font-size:17px;margin:22px 0 8px}
   .prices th:nth-child(5),.prices td:nth-child(5){display:none}
   .prices{font-size:14px}
   .prices th:nth-child(1){width:auto}.prices th:nth-child(3){width:31%}.prices th:nth-child(4){width:29%}
+  .prices.bt7 th:nth-child(4),.prices.bt7 td:nth-child(4),.prices.bt7 th:nth-child(7),.prices.bt7 td:nth-child(7){display:none}
+  .prices.bt7 th:nth-child(1){width:auto}.prices.bt7 th:nth-child(3){width:31%}.prices.bt7 th:nth-child(6){width:29%}
   .prices td:nth-child(n+2),.prices th:nth-child(n+2){padding-left:4px;padding-right:4px}
   .prices small{display:none}
   .ruling,.shares,.ruling tbody,.shares tbody{display:block}
@@ -238,6 +241,23 @@ h3{font-size:17px;margin:22px 0 8px}
 .kgrid b{display:block;font-weight:600;line-height:1.3}
 .kgrid small{display:block;margin-top:3px;color:var(--dust);font-size:13.5px;line-height:1.4}
 @media (max-width:640px){.keyt td:first-child{white-space:normal}.kcards .gstrip span{font-size:12.5px}}
+.vgrid{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;max-width:880px}
+.vgrid li{display:flex;flex-direction:column;padding:10px 14px 12px;border:1px solid var(--seam);border-radius:12px;background:var(--board)}
+.vgrid img{display:block;width:100%;height:auto;margin:0 0 6px}
+.vgrid b{font-weight:600;font-size:17px;line-height:1.3}
+.vgrid small{display:block;margin:2px 0 10px;color:var(--dust);font-size:13.5px;line-height:1.4}
+.vgrid dl{margin:auto 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14.5px;line-height:1.35}
+.vgrid dt{color:var(--dust)}
+.vgrid dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.vgrid dd small{display:inline;margin:0;font-size:12.5px}
+.g-homes .gstrip span{font-size:13.5px}
+.g-rich img{max-width:600px}
+@media (max-width:640px){.g-homes .gstrip{grid-template-columns:1fr}
+  .vgrid li{display:grid;grid-template-columns:118px minmax(0,1fr);grid-template-areas:"pic name" "pic desc" "dl dl";column-gap:12px;padding:10px 12px 12px}
+  .vgrid img{grid-area:pic;align-self:center;margin:0}
+  .vgrid b{grid-area:name;align-self:end}
+  .vgrid li>small{grid-area:desc;margin-bottom:6px}
+  .vgrid dl{grid-area:dl;margin-top:4px}}
 .mapbox{position:relative;container-type:inline-size;overflow:hidden;border-radius:12px;border:1px solid var(--seam);background:#5fb0b4}
 .gfig .mapbox img,.mapbox img{display:block;width:100%;height:auto;border:0;border-radius:0}
 .mlab{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;pointer-events:none;font:700 clamp(9px,1.95cqw,23px)/1 var(--f-body);letter-spacing:.05em;text-transform:uppercase;color:#fffdf6;text-shadow:1px 0 0 #6d6a64,-1px 0 0 #6d6a64,0 1px 0 #6d6a64,0 -1px 0 #6d6a64,1px 1px 0 #6d6a64,-1px -1px 0 #6d6a64,1px -1px 0 #6d6a64,-1px 1px 0 #6d6a64,0 0 3px #6d6a64}
