@@ -2,7 +2,7 @@
 
 > Calculators and guides for ROB RUN, the multiplayer crime sandbox by Kefir (free to play, in Early Access on Steam since 4 November 2026). Every page exists in Russian, English, Spanish, Portuguese, German and French. Numbers come from the game files and in-game screenshots, and names are the game's own.
 
-Updated: 2026-12-01
+Updated: 2026-12-05
 
 ## Key facts
 
@@ -29,6 +29,7 @@ Updated: 2026-12-01
 - [How jail time works](https://robruncalc.com/en/jail-time/): The formula, the 40% rule and a real court ruling line by line.
 - [Tattoos](https://robruncalc.com/en/tattoos/): All 23 Tattoo Artist tattoos and the jail time each one needs.
 - [Change server and play with friends](https://robruncalc.com/en/servers/): Change state, find your friends and party up.
+- [Veterans servers](https://robruncalc.com/en/veterans/): The restricted servers of the December 1 update: 500 years or $17.99, TPM 2.0 and Secure Boot.
 - [Looty Bay map](https://robruncalc.com/en/map/): Where the Fences, Smuggler's Vans, bank and police are.
 - [Keys](https://robruncalc.com/en/keys/): What every Safe Key, Room Key and Keycard opens, plus the Drill and lockpicks.
 - [How to become a cop](https://robruncalc.com/en/police/): Starting duty, badges, pay and the rules on shift.
