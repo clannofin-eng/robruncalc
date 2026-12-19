@@ -75,6 +75,7 @@ if(!('IntersectionObserver' in window)){for(i=0;i<f.length;i++)f[i].classList.ad
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.6});
 for(i=0;i<f.length;i++)io.observe(f[i]);})();
 </script>
-<footer class="site-end"><span class="foot-links"><a class="linkish" href="/de/privacy/">Datenschutz</a></span></footer>
+<footer class="site-end"><span class="foot-links"><a class="linkish" href="/de/about/">Über die Seite</a>
+<a class="linkish" href="/de/privacy/">Datenschutz</a></span></footer>
 </body>
 </html>

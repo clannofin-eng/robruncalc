@@ -2,11 +2,13 @@
 
 > Calculators and guides for ROB RUN, the multiplayer crime sandbox by Kefir (free to play, in Early Access on Steam since 4 November 2026). Every page exists in Russian, English, Spanish, Portuguese, German and French. Numbers come from the game files and in-game screenshots, and names are the game's own.
 
-Updated: 2026-12-05
+Updated: 2026-12-19
 
 ## Key facts
 
-- Jail time: in the federal raid, every full $500,000 of what you own in the state becomes 1 year, up to 40 years per state. Bought property counts at 40% of its price; money, shipment research, bushes and cargo count in full.
+- Jail time: in the federal raid, every full $500,000 of what you own in the state becomes 1 year, up to 40 years per state. Bought property counts at 40% of its price; money, shipment research, bushes and cargo count in full. Since 4 December 2026 one server gives at most 40 years of jail time in total, and since 17 November no more than 40 years a day. Since 18 December 2026, surrendering to the feds while your base is under a raid block (after a breach) confiscates your property without counting it.
+- Lenny's shipments tree has 173 shipments in 8 branches; the 18 December 2026 update added Barbed Wire ($60,000 research, level 1 settlement) and Electrified Barbed Wire ($180,000, level 2) to Construction, for the fence's Security System slot.
+- Notoriety (one visit to Looty Bay, levels 1 to 5) raises what the Fence pays for items by up to 50% and what the Smuggler pays for cargo by up to 25%. Since 10 December 2026 a solo player in Mixed mode starts at level 5; the temporary Solo mode keeps parties out and starts at level 1.
 - Every state (server) lives 7 days, then the federal raid confiscates everything in it. Jail time, cosmetics and name carry over.
 - Looty Bay has 4 Fences ($ on the map, they buy items) and 2 Smuggler's Vans (green box, they buy cargo). Looty Bay Bank is in the north of Downtown, the Police Station in Palmside.
 - A bank account costs $5,000 at Looty Bay Bank, and you need one to launder cash.
@@ -22,8 +24,10 @@ Updated: 2026-12-05
 
 ## Guides
 
+- [Game updates](https://robruncalc.com/en/updates/): Every December 2026 update in plain words and what it changes for you.
 - [Beginner guide](https://robruncalc.com/en/start/): Where to start: the tutorial, roles, first money and how not to lose everything.
 - [How to make money](https://robruncalc.com/en/money/): Every way: robbery, dumpsters, cargo, production, police, taxes and businesses.
+- [Notoriety and Solo mode](https://robruncalc.com/en/notoriety/): Level bonuses at the Fence and Smuggler, Solo vs Mixed mode and Most Wanted.
 - [House and plot](https://robruncalc.com/en/house/): Rent a plot, buy a settlement, houses, buildings and base defense.
 - [Cars](https://robruncalc.com/en/cars/): Renting and buying, every car with its price, the garage and tuning.
 - [How jail time works](https://robruncalc.com/en/jail-time/): The formula, the 40% rule and a real court ruling line by line.
@@ -51,4 +55,5 @@ Updated: 2026-12-05
 
 ## Optional
 
+- [About the site](https://robruncalc.com/en/about/): who makes it, where the numbers come from, how to report a mistake
 - [Sitemap](https://robruncalc.com/sitemap.xml): every page in all six languages
